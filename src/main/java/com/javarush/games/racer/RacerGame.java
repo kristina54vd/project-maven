@@ -8,7 +8,7 @@ public class RacerGame extends Game {
     public static final int HEIGHT = 64;
     public static final int CENTER_X = WIDTH / 2;
     public static final int ROADSIDE_WIDTH = 14;
-    private static final int RACE_GOAL_CARS_COUNT = 40;
+    private static final int RACE_GOAL_CARS_COUNT = 2;
     private PlayerCar player;
     private RoadMarking roadMarking;
     private RoadManager roadManager;
@@ -55,7 +55,7 @@ public class RacerGame extends Game {
         drawScene();
         setTurnTimer(40);
         isGameStopped = false;
-        score = 3500;
+        score = 100;
     }
 
     private void drawScene() {
